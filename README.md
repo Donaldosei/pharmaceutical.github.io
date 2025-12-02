@@ -1,1 +1,0 @@
-# pharmaceutical.github.io
